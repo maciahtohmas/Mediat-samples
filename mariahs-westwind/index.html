@@ -25,6 +25,7 @@ nav.links{display:none;gap:22px}nav.links a{text-decoration:none;font-weight:600
 .hero .btn-line{color:var(--mainink)}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}.chips li{font-size:14px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.14)}
 .now{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-weight:700;font-size:15px}.now i{width:10px;height:10px;border-radius:50%;background:#7ee08a;display:inline-block}.now.closed i{background:#ff9a8a}.now[hidden]{display:none}
 .art svg{display:block;width:100%;height:auto;border-radius:var(--r);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.art img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);box-shadow:0 18px 40px rgba(0,0,0,.25)}
 section.block{padding:48px 0}@media (min-width:880px){section.block{padding:72px 0}}
 .head p{margin:8px 0 0;color:var(--ink2)}
 .cards{display:grid;gap:14px;margin-top:24px;grid-template-columns:minmax(0,1fr)}@media (min-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:1000px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -43,7 +44,7 @@ footer a{color:#fff;padding:12px 0;margin:-12px 0}footer .credit{margin-top:14px
 .callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid rgba(0,0,0,.1);transition:transform .25s}
 .callbar .btn{flex:1}.callbar.away{transform:translateY(110%)}@media (prefers-reduced-motion:reduce){.callbar{transition:none}}@media (min-width:760px){.callbar{display:none}}
 
-@media (max-width:879px){.hero .wrap{padding-top:20px}.art{order:-1}.art svg{aspect-ratio:16/9;object-fit:cover;height:auto}}
+@media (max-width:879px){.hero .wrap{padding-top:20px}.art{order:-1}.art svg{aspect-ratio:16/9;object-fit:cover;height:auto}.art img{aspect-ratio:16/9}}
 .patio{background:var(--acc);color:var(--accink)}.patio .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-top:18px;padding-bottom:18px}
 .patio div{display:flex;align-items:center;gap:12px;font-weight:700;font-size:17px;line-height:1.25}.patio svg{flex:none}
 @media (min-width:880px){.patio .wrap{display:flex;justify-content:center;gap:56px}}
@@ -68,16 +69,7 @@ footer a{color:#fff;padding:12px 0;margin:-12px 0}footer .credit{margin-top:14px
 <p class="now" id="now" hidden><i></i><span></span></p>
 
 </div>
-<div class="art"><svg viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a sunny patio table with eggs Benedict, coffee and a mimosa">
-<rect width="480" height="360" fill="#bfe3f2"/><circle cx="380" cy="80" r="52" fill="#ffd451"/><circle cx="380" cy="80" r="74" fill="#ffd451" opacity=".25"/>
-<g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".85"><path d="M30 70c40-10 70 10 110 0"/><path d="M60 100c40-10 70 10 110 0"/><path d="M20 130c30-8 50 8 80 0"/></g>
-<path d="M0 230h480v130H0z" fill="#2f7a8c"/><path d="M0 230h480v14H0z" fill="#25616f"/>
-<ellipse cx="210" cy="262" rx="120" ry="26" fill="#000" opacity=".18"/><ellipse cx="210" cy="250" rx="120" ry="28" fill="#fff"/><ellipse cx="210" cy="248" rx="96" ry="20" fill="#f4f1ea"/>
-<g><ellipse cx="170" cy="238" rx="40" ry="12" fill="#d9a35a"/><ellipse cx="170" cy="230" rx="34" ry="10" fill="#e0b46e"/><ellipse cx="170" cy="222" rx="30" ry="12" fill="#fff8e6"/><path d="M142 222c6 12 50 12 56 0 0 10-6 18-28 18s-28-8-28-18z" fill="#ffc93c"/><circle cx="160" cy="216" r="2.5" fill="#3f7d3a"/><circle cx="178" cy="214" r="2.5" fill="#3f7d3a"/></g>
-<g><ellipse cx="250" cy="238" rx="40" ry="12" fill="#d9a35a"/><ellipse cx="250" cy="230" rx="34" ry="10" fill="#e0b46e"/><ellipse cx="250" cy="222" rx="30" ry="12" fill="#fff8e6"/><path d="M222 222c6 12 50 12 56 0 0 10-6 18-28 18s-28-8-28-18z" fill="#ffc93c"/><circle cx="242" cy="216" r="2.5" fill="#3f7d3a"/></g>
-<g><path d="M360 150h40l-6 92h-28z" fill="#fff" opacity=".55"/><path d="M362 172h36l-5 68h-26z" fill="#ffa62b"/><path d="M362 172h36" stroke="#fff" stroke-width="3"/><circle cx="372" cy="190" r="2" fill="#fff"/><circle cx="386" cy="210" r="2" fill="#fff"/></g>
-<g><rect x="70" y="196" width="44" height="50" rx="8" fill="#e85d3f"/><path d="M114 208c16 0 16 26 0 26" stroke="#e85d3f" stroke-width="7" fill="none"/><ellipse cx="92" cy="198" rx="22" ry="5" fill="#5a3420"/><path d="M84 182c-6-8 6-12 0-20M98 182c-6-8 6-12 0-20" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/></g>
-</svg></div>
+<div class="art"><img src="https://static.spotapps.co/spots/f5/7496886ac240cfbdd40c02a5733b90/full" alt="Steak with two sunny side up eggs and hash browns at Mariah&#x27;s Westwind" decoding="async" width="480" height="360"></div>
 </div></section>
 
 <div class="patio" aria-label="Highlights"><div class="wrap">
@@ -106,7 +98,7 @@ footer a{color:#fff;padding:12px 0;margin:-12px 0}footer .credit{margin-top:14px
 </main>
 <footer><div class="wrap">
 <p style="margin:0"><strong>Mariah&#x27;s Westwind</strong> · 1691 Melrose Dr, San Marcos, CA 92078 · <a href="tel:+17607368108">(760) 736-8108</a></p>
-<p class="credit">Sample homepage by MEDIA-T showing what a new site could look like. Not affiliated with or approved by Mariah&#x27;s Westwind. The menu, hours, phone and address come from the restaurant&#x27;s own website and would be confirmed with the owner before anything goes live. Drawings are illustrations, not photos.</p>
+<p class="credit">Sample homepage by MEDIA-T showing what a new site could look like. Not affiliated with or approved by Mariah&#x27;s Westwind. The menu, hours, phone and address come from the restaurant&#x27;s own website and would be confirmed with the owner before anything goes live. Photos come from the business's current website.</p>
 </div></footer>
 <div class="callbar away" id="bar"><a class="btn btn-acc" href="tel:+17607368108">Call</a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Mariah%27s+Westwind+1691+Melrose+Dr+San+Marcos%2C+CA+92078">Directions</a></div>
 <script>{
