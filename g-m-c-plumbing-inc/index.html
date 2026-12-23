@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>GMC Plumbing Inc.: Sample Homepage</title>
+<meta name="description" content="GMC Plumbing Inc., a licensed, insured and bonded plumbing company in Van Nuys, CA: sewer and drain cleaning, hydro jetting, septic, water heaters and leak detection. Sample homepage by MEDIA-T.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7fb;--ink:#0f1a26;--ink2:color-mix(in srgb,#0f1a26 72%,#f4f7fb);--main:#0f3d6b;--mainink:#fff;--acc:#f2a516;--accink:#0f1a26;--soft:#e0ebf5;--head:'Archivo Black', Impact, sans-serif;--body:Archivo, system-ui, sans-serif;--r:14px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,58px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px;line-height:1.15}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.banner{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid rgba(0,0,0,.08)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:66px}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.05;min-height:44px;justify-content:center;margin-right:auto}.brand b{font-family:var(--head);font-weight:400;font-size:21px}.brand small{font-size:13px;color:var(--ink2)}
+nav.links{display:none;gap:22px}nav.links a{text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}@media (min-width:860px){nav.links{display:flex}}
+.burger{width:46px;height:46px;border-radius:12px;border:1px solid rgba(0,0,0,.15);background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--ink)}@media (min-width:860px){.burger{display:none}}
+.burger svg{width:22px;height:22px}
+#drawer{position:fixed;inset:0;z-index:40;background:var(--main);color:var(--mainink);padding:20px max(5vw,16px);display:flex;flex-direction:column;gap:6px}#drawer[hidden]{display:none}
+#drawer a{font-family:var(--head);font-weight:400;font-size:34px;text-decoration:none;padding:10px 0}#drawer .x{align-self:flex-end;color:var(--mainink);border-color:rgba(255,255,255,.4)}
+.btn{min-width:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;font:700 16px var(--body);text-decoration:none;border:2px solid transparent;white-space:nowrap}
+.btn-acc{background:var(--acc);color:var(--accink)}.btn-line{border-color:currentColor}.top .btn{min-height:44px;padding:0 18px;font-size:15px}@media (max-width:420px){.top .btn{display:none}}
+.hero{background:var(--main);color:var(--mainink)}.hero .wrap{display:grid;gap:28px;padding-top:36px;padding-bottom:40px}
+@media (min-width:880px){.hero .wrap{grid-template-columns:1fr 1fr;align-items:center;padding-top:64px;padding-bottom:64px;gap:48px}}
+.kick{font-weight:700;font-size:15px;opacity:.85;margin:0 0 10px}
+.hero p.lead{font-size:19px;margin:16px 0 0;max-width:38ch;opacity:.92}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero .btn-line{color:var(--mainink)}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}.chips li{font-size:14px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.14)}
+.art svg{display:block;width:100%;height:auto;border-radius:var(--r);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+section.block{padding:48px 0}@media (min-width:880px){section.block{padding:72px 0}}
+.head p{margin:8px 0 0;color:var(--ink2)}
+.cards{display:grid;gap:14px;margin-top:24px;grid-template-columns:minmax(0,1fr)}@media (min-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:1000px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:#fff;color:#1d1d1d;border:1px solid rgba(0,0,0,.08);border-radius:var(--r);overflow:hidden}.card .ph{aspect-ratio:4/3;background:var(--soft);display:grid;place-items:center;color:color-mix(in srgb,var(--main) 70%,#fff);font-size:13px;font-weight:700}
+.card .ph svg{width:44px;height:44px;opacity:.7}@media (max-width:639px){.card{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center}.card .ph{aspect-ratio:auto;height:100%;min-height:96px}.card .ph svg{width:32px;height:32px}.card div.t{padding:14px 16px}.card h3{font-size:20px}}.card div.t{padding:18px 20px 20px}.card p{margin:6px 0 0;color:#555;font-size:16px}
+.note{margin:16px 0 0;font-size:14px;color:var(--ink2)}
+.about{background:var(--soft)}.about .wrap{display:grid;gap:20px}@media (min-width:880px){.about .wrap{grid-template-columns:1.2fr 1fr;align-items:center;gap:48px}}
+.about p{margin:12px 0 0;font-size:18px}.big{font-family:var(--head);font-weight:400;font-size:clamp(40px,7vw,72px);line-height:1;color:var(--main);margin:0}.big small{display:block;font:600 16px var(--body);color:var(--ink2);margin-top:10px}
+.visit .wrap{display:grid;gap:22px}@media (min-width:880px){.visit .wrap{grid-template-columns:1fr 1fr;gap:40px;align-items:start}}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px;margin:22px 0 0}dt{font-weight:700}dd{margin:0;color:var(--ink2)}
+.find{background:var(--main);color:var(--mainink);border-radius:var(--r);padding:28px 24px;display:grid;gap:6px;justify-items:start}
+.find b{font-family:var(--head);font-weight:400;font-size:clamp(28px,4vw,38px);line-height:1.05}.find span{opacity:.85}.find .btn{margin-top:12px;background:var(--mainink);color:var(--main)}
+footer{background:#141414;color:#d8d8d8;padding:32px 0 96px;font-size:15px}@media (min-width:760px){footer{padding-bottom:32px}}
+footer a{color:#fff;display:inline-block;padding:12px 0;margin:-12px 0}dd a{display:inline-block;padding:12px 0;margin:-12px 0}footer .credit{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.15);font-size:13px;color:#b8b8b8}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid rgba(0,0,0,.1);transition:transform .25s}
+.callbar .btn{flex:1}.callbar.away{transform:translateY(110%)}@media (prefers-reduced-motion:reduce){.callbar{transition:none}}@media (min-width:760px){.callbar{display:none}}
+</style></head><body>
+<div class="banner">Sample design by MEDIA-T. Not the official GMC Plumbing Inc. website.</div>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top" aria-label="GMC Plumbing Inc., back to top"><b>GMC Plumbing Inc.</b><small>Van Nuys, CA</small></a>
+<nav class="links" aria-label="Sections"><a href="#menu">Services</a><a href="#about">About</a><a href="#visit">Contact</a></nav>
+<a class="btn btn-acc" href="tel:+18188261960">Call</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<nav id="drawer" hidden aria-label="Menu"><button class="burger x" id="close" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<a href="#top">Home</a><a href="#menu">Services</a><a href="#about">About</a><a href="#visit">Contact</a></nav>
+<main id="top">
+<section class="hero" aria-labelledby="h"><div class="wrap">
+<div>
+<p class="kick">Licensed, insured &amp; bonded</p>
+<h1 id="h">Sewer, drain and septic plumbing in Van Nuys.</h1>
+<p class="lead">Plumbing service across Los Angeles, Orange and Ventura Counties. Call today to schedule.</p>
+<div class="acts" id="heroacts"><a class="btn btn-acc" href="tel:+18188261960">Call 818-826-1960</a><a class="btn btn-line" href="#menu">See services</a></div>
+<ul class="chips"><li>Sewer &amp; drains</li><li>Septic</li><li>Water heaters</li><li>Leak detection</li></ul>
+</div>
+<div class="art"><svg viewBox="0 0 480 360" role="img" aria-label="Drawing for GMC Plumbing Inc., an illustration"><rect width="480" height="360" fill="var(--main)"/><circle cx="380" cy="70" r="110" fill="var(--acc)" opacity=".18"/><circle cx="70" cy="300" r="140" fill="#fff" opacity=".05"/><rect y="280" width="480" height="80" fill="#4f8a5b"/><rect y="280" width="480" height="8" fill="#3a6a44"/>
+<path d="M120 170l100-80 100 80v110H120z" fill="#fff"/><path d="M100 176l120-96 120 96-12 12-108-86-108 86z" fill="var(--acc)"/>
+<rect x="196" y="210" width="48" height="70" rx="4" fill="var(--main)"/><circle cx="234" cy="248" r="3" fill="#fff"/><rect x="140" y="196" width="40" height="36" rx="3" fill="#cfe6f2"/><rect x="260" y="196" width="40" height="36" rx="3" fill="#cfe6f2"/>
+<rect x="390" y="200" width="16" height="80" fill="#7a4a2a"/><circle cx="398" cy="180" r="44" fill="#4f8a5b"/><circle cx="380" cy="160" r="26" fill="#5fa06b"/>
+<g transform="translate(40 230)"><rect width="54" height="40" rx="4" fill="var(--acc)"/><rect x="16" y="-10" width="22" height="12" rx="3" fill="none" stroke="var(--acc)" stroke-width="5"/><rect y="14" width="54" height="5" fill="#000" opacity=".2"/></g><g transform="translate(330 120) rotate(-30)"><rect x="-8" y="0" width="16" height="110" rx="6" fill="#d9d9d9"/><path d="M-22 -10h44v22h-14v-10h-16v10h-14z" fill="#d9d9d9"/></g></svg></div>
+</div></section>
+
+<section class="block" id="menu" aria-labelledby="mt"><div class="wrap">
+<div class="head"><h2 id="mt">Services</h2><p>Call to schedule any of these.</p></div>
+<div class="cards"><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Sewer &amp; Drain Cleaning</h3><p>Clearing clogged sewer and drain lines.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Yard Drain Cleaning</h3><p>Clearing outdoor yard drains.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Hydro Jetting</h3><p>High-pressure water cleaning for pipes.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Sewer Camera Inspection</h3><p>A camera look inside your sewer line.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Sewer Replacement</h3><p>Replacing damaged or failing sewer lines.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Septic Tank Pumping &amp; Inspection</h3><p>Pumping and inspecting septic tanks.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Water Heaters</h3><p>Water heater service.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Leak Detection</h3><p>Finding leaks in your plumbing.</p></div></article></div>
+<p class="note">Serving Los Angeles, Orange and Ventura Counties. Call 818-826-1960 to schedule.</p>
+</div></section>
+
+<section class="block about" id="about" aria-labelledby="at"><div class="wrap">
+<div><h2 id="at">About us</h2><p>GMC Plumbing Inc. is a licensed, insured and bonded plumbing company based in Van Nuys, serving Los Angeles, Orange and Ventura Counties. From sewer and drain cleaning and hydro jetting to septic service, water heaters and leak detection, one call gets it scheduled.</p>
+<div class="acts"><a class="btn btn-line" href="https://www.google.com/search?q=GMC+Plumbing+Inc+Van+Nuys+reviews">Read reviews on Google</a></div></div>
+<p class="big">3 counties<small>Los Angeles, Orange &amp; Ventura</small></p>
+</div></section>
+
+<section class="block visit" id="visit" aria-labelledby="vt"><div class="wrap">
+<div><h2 id="vt">Contact</h2>
+<dl><dt>Phone</dt><dd><a href="tel:+18188261960">818-826-1960</a></dd><dt>Hours</dt><dd>Call for today's hours.</dd><dt>Address</dt><dd>14536 Friar St, Van Nuys, CA 91411</dd><dt>Service area</dt><dd>Los Angeles, Orange and Ventura Counties</dd></dl>
+<div class="acts"><a class="btn btn-acc" href="tel:+18188261960">Call 818-826-1960</a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=14536+Friar+St%2C+Van+Nuys%2C+CA+91411">Get directions</a></div></div>
+<div class="find"><b>Van Nuys</b><span>14536 Friar St, Van Nuys, CA 91411</span><a class="btn " href="https://www.google.com/maps/search/?api=1&amp;query=14536+Friar+St%2C+Van+Nuys%2C+CA+91411">Open in Google Maps</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p style="margin:0"><strong>GMC Plumbing Inc.</strong> · 14536 Friar St, Van Nuys, CA 91411</p>
+<p class="credit">Sample design by MEDIA-T showing what a new site could look like. Not affiliated with or approved by GMC Plumbing Inc. Services, phone, address and service area come from the company's own website and would be confirmed with the owner before anything goes live. Service descriptions are short summaries, and the drawing is an illustration, not a photo.</p>
+</div></footer>
+<div class="callbar away" id="bar"><a class="btn btn-acc" href="tel:+18188261960">Call</a><a class="btn btn-line" href="#visit">Contact</a></div>
+<script>{
+const bar=document.getElementById('bar');const io=new IntersectionObserver(e=>bar.classList.toggle('away',e[0].isIntersecting));io.observe(document.getElementById('heroacts'));
+const b=document.getElementById('burger'),d=document.getElementById('drawer'),c=document.getElementById('close');
+const set=o=>{d.hidden=!o;b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';(o?c:b).focus()};
+b.onclick=()=>set(true);c.onclick=()=>set(false);d.querySelectorAll('a').forEach(a=>a.onclick=()=>set(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!d.hidden)set(false)});
+}</script>
+</body></html>

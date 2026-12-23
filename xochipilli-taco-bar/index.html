@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Xochipilli Taco Bar: Sample Homepage</title>
+<meta name="description" content="Xochipilli Taco Bar, Mexican restaurant at 7213 Balboa Blvd, Van Nuys, CA. Sample homepage by MEDIA-T.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fffaf3;--ink:#24160f;--ink2:color-mix(in srgb,#24160f 72%,#fffaf3);--main:#0e5f63;--mainink:#fff;--acc:#e83e8c;--accink:#fff;--soft:#ffe7d1;--head:'Lilita One', system-ui, sans-serif;--body:Rubik, system-ui, sans-serif;--r:14px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,58px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px;line-height:1.15}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.banner{background:#111;color:#fff;font-size:13px;text-align:center;padding:8px 16px}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid rgba(0,0,0,.08)}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:66px}
+.brand{display:flex;flex-direction:column;text-decoration:none;line-height:1.05;min-height:44px;justify-content:center;margin-right:auto}.brand b{font-family:var(--head);font-weight:400;font-size:21px}.brand small{font-size:13px;color:var(--ink2)}
+nav.links{display:none;gap:22px}nav.links a{text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}@media (min-width:860px){nav.links{display:flex}}
+.burger{width:46px;height:46px;border-radius:12px;border:1px solid rgba(0,0,0,.15);background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--ink)}@media (min-width:860px){.burger{display:none}}
+.burger svg{width:22px;height:22px}
+#drawer{position:fixed;inset:0;z-index:40;background:var(--main);color:var(--mainink);padding:20px max(5vw,16px);display:flex;flex-direction:column;gap:6px}#drawer[hidden]{display:none}
+#drawer a{font-family:var(--head);font-weight:400;font-size:34px;text-decoration:none;padding:10px 0}#drawer .x{align-self:flex-end;color:var(--mainink);border-color:rgba(255,255,255,.4)}
+.btn{min-width:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 22px;border-radius:999px;font:700 16px var(--body);text-decoration:none;border:2px solid transparent;white-space:nowrap}
+.btn-acc{background:var(--acc);color:var(--accink)}.btn-line{border-color:currentColor}.top .btn{min-height:44px;padding:0 18px;font-size:15px}@media (max-width:420px){.top .btn{display:none}}
+.hero{background:var(--main);color:var(--mainink)}.hero .wrap{display:grid;gap:28px;padding-top:36px;padding-bottom:40px}
+@media (min-width:880px){.hero .wrap{grid-template-columns:1fr 1fr;align-items:center;padding-top:64px;padding-bottom:64px;gap:48px}}
+.kick{font-weight:700;font-size:15px;opacity:.85;margin:0 0 10px}
+.hero p.lead{font-size:19px;margin:16px 0 0;max-width:38ch;opacity:.92}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero .btn-line{color:var(--mainink)}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}.chips li{font-size:14px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.14)}
+.art svg{display:block;width:100%;height:auto;border-radius:var(--r);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+section.block{padding:48px 0}@media (min-width:880px){section.block{padding:72px 0}}
+.head p{margin:8px 0 0;color:var(--ink2)}
+.cards{display:grid;gap:14px;margin-top:24px;grid-template-columns:minmax(0,1fr)}@media (min-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (min-width:1000px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:#fff;color:#1d1d1d;border:1px solid rgba(0,0,0,.08);border-radius:var(--r);overflow:hidden}.card .ph{aspect-ratio:4/3;background:var(--soft);display:grid;place-items:center;color:color-mix(in srgb,var(--main) 70%,#fff);font-size:13px;font-weight:700}
+.card .ph svg{width:44px;height:44px;opacity:.7}@media (max-width:639px){.card{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center}.card .ph{aspect-ratio:auto;height:100%;min-height:96px}.card .ph svg{width:32px;height:32px}.card div.t{padding:14px 16px}.card h3{font-size:20px}}.card div.t{padding:18px 20px 20px}.card p{margin:6px 0 0;color:#555;font-size:16px}
+.note{margin:16px 0 0;font-size:14px;color:var(--ink2)}
+.about{background:var(--soft)}.about .wrap{display:grid;gap:20px}@media (min-width:880px){.about .wrap{grid-template-columns:1.2fr 1fr;align-items:center;gap:48px}}
+.about p{margin:12px 0 0;font-size:18px}.big{font-family:var(--head);font-weight:400;font-size:clamp(40px,7vw,72px);line-height:1;color:var(--main);margin:0}.big small{display:block;font:600 16px var(--body);color:var(--ink2);margin-top:10px}
+.visit .wrap{display:grid;gap:22px}@media (min-width:880px){.visit .wrap{grid-template-columns:1fr 1fr;gap:40px;align-items:start}}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 18px;margin:22px 0 0}dt{font-weight:700}dd{margin:0;color:var(--ink2)}
+.find{background:var(--main);color:var(--mainink);border-radius:var(--r);padding:28px 24px;display:grid;gap:6px;justify-items:start}
+.find b{font-family:var(--head);font-weight:400;font-size:clamp(28px,4vw,38px);line-height:1.05}.find span{opacity:.85}.find .btn{margin-top:12px;background:var(--mainink);color:var(--main)}
+footer{background:#141414;color:#d8d8d8;padding:32px 0 96px;font-size:15px}@media (min-width:760px){footer{padding-bottom:32px}}
+footer a{color:#fff;display:inline-block;padding:12px 0;margin:-12px 0}dd a{display:inline-block;padding:12px 0;margin:-12px 0}footer .credit{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.15);font-size:13px;color:#b8b8b8}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid rgba(0,0,0,.1);transition:transform .25s}
+.callbar .btn{flex:1}.callbar.away{transform:translateY(110%)}@media (prefers-reduced-motion:reduce){.callbar{transition:none}}@media (min-width:760px){.callbar{display:none}}
+</style></head><body>
+<div class="banner">Sample design by MEDIA-T. Not the official Xochipilli Taco Bar website.</div>
+<header class="top"><div class="wrap">
+<a class="brand" href="#top" aria-label="Xochipilli Taco Bar, back to top"><b>Xochipilli Taco Bar</b><small>Van Nuys, CA</small></a>
+<nav class="links" aria-label="Sections"><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit</a></nav>
+<a class="btn btn-acc" href="tel:+18189222443">Call</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<nav id="drawer" hidden aria-label="Menu"><button class="burger x" id="close" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<a href="#top">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit</a></nav>
+<main id="top">
+<section class="hero" aria-labelledby="h"><div class="wrap">
+<div>
+<p class="kick">Xochipilli Taco Bar · Since 2021</p>
+<h1 id="h">Mexican food on Balboa Blvd.</h1>
+<p class="lead">Desayunos, combinaciones, mariscos, caldos and the taco bar, plus margaritas, at 7213 Balboa Blvd in Van Nuys.</p>
+<div class="acts" id="heroacts"><a class="btn btn-acc" href="tel:+18189222443">Call (818) 922-2443</a><a class="btn btn-line" href="#menu">See menu</a></div>
+<ul class="chips"><li>Breakfast to dinner</li><li>Catering</li><li>Reservations</li><li>Van Nuys</li></ul>
+</div>
+<div class="art"><svg viewBox="0 0 480 360" role="img" aria-label="Drawing for Xochipilli Taco Bar"><rect width="480" height="360" fill="var(--main)"/><circle cx="380" cy="70" r="110" fill="var(--acc)" opacity=".18"/><circle cx="70" cy="300" r="140" fill="#fff" opacity=".05"/><rect y="262" width="480" height="98" fill="var(--soft)"/><rect y="262" width="480" height="8" fill="#000" opacity=".12"/><ellipse cx="220" cy="276" rx="130" ry="22" fill="#000" opacity=".18"/><ellipse cx="220" cy="262" rx="130" ry="30" fill="#fff"/><ellipse cx="220" cy="258" rx="96" ry="20" fill="#f1ece4"/>
+<path d="M150 256c8-26 40-38 70-36s58 12 66 36c-30 10-106 10-136 0z" fill="var(--acc)"/><circle cx="190" cy="236" r="9" fill="#fff" opacity=".55"/><circle cx="236" cy="230" r="7" fill="#fff" opacity=".45"/><circle cx="214" cy="244" r="5" fill="#3f7d3a"/><circle cx="250" cy="246" r="5" fill="#3f7d3a"/>
+<path d="M190 206c-8-12 8-16 0-28M222 200c-8-12 8-16 0-28M254 206c-8-12 8-16 0-28" stroke="#fff" stroke-width="4" fill="none" opacity=".7" stroke-linecap="round"/>
+<g><path d="M380 180h40l-6 80h-28z" fill="#fff" opacity=".5"/><path d="M382 200h36l-4 58h-28z" fill="var(--acc)" opacity=".75"/></g><rect x="70" y="200" width="6" height="64" rx="3" fill="#e8e8e8"/><rect x="88" y="200" width="6" height="64" rx="3" fill="#e8e8e8"/></svg></div>
+</div></section>
+
+<section class="block" id="menu" aria-labelledby="mt"><div class="wrap">
+<div class="head"><h2 id="mt">Menu</h2><p>Traditional Mexican cooking, from breakfast to dinner.</p></div>
+<div class="cards"><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Desayunos</h3><p>Red or green chilaquiles, Huevos Divorciados, Huevos Rancheros and the Desayuno Xochipilli.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Combinaciones</h3><p>Carne asada, birria, chile relleno, chile en nogada, chicken mole and fajitas.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Taco Bar</h3><p>Chicken, beef, pork, seafood and vegetarian tacos.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Mariscos</h3><p>Aguachiles, camarones rancheros, shrimp cocktail and garlic shrimp.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Caldos</h3><p>Pozole, menudo, birria en caldo, shrimp, beef and chicken soups.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Botanas</h3><p>Guacamole, nachos, quesabirria, flautas ahogadas and the Xochipilli appetizer platter.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Margaritas</h3><p>Classic, cucumber and spicy pineapple margaritas, plus a berry mojito.</p></div></article><article class="card"><div class="ph" role="img" aria-label="Photo spot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="13" rx="3"/><path d="M8 7l2-3h4l2 3"/><circle cx="12" cy="13.5" r="3.5"/></svg></div><div class="t"><h3>Postres</h3><p>Churros con cajeta, capirotada and pan de elote.</p></div></article></div>
+<p class="note">See the <a href="https://xochipillitacobar.com/van-nuys-xochipilli-taco-bar-food-menu">full menu</a> for every dish and today's prices.</p>
+</div></section>
+
+<section class="block about" id="about" aria-labelledby="at"><div class="wrap">
+<div><h2 id="at">About us</h2><p>Xochipilli Taco Bar opened in Van Nuys in 2021 with a menu built on simple, honest cooking: traditional Mexican dishes made with fresh ingredients, from classic recipes to new ideas from the kitchen.</p><p>We also cater birthdays, holiday parties, corporate events and weddings, and host private parties and group reservations.</p>
+<div class="acts"><a class="btn btn-line" href="https://xochipillitacobar.com/van-nuys-xochipilli-taco-bar-catering">Catering</a><a class="btn btn-line" href="https://www.google.com/search?q=Xochipilli+Taco+Bar+Van+Nuys+reviews">Read reviews on Google</a></div></div>
+<p class="big">Since 2021<small>7213 Balboa Blvd, Van Nuys</small></p>
+</div></section>
+
+<section class="block visit" id="visit" aria-labelledby="vt"><div class="wrap">
+<div><h2 id="vt">Visit</h2>
+<dl><dt>Address</dt><dd>7213 Balboa Blvd, Van Nuys, CA 91406</dd><dt>Phone</dt><dd><a href="tel:+18189222443">(818) 922-2443</a></dd><dt>Hours</dt><dd>Mon–Fri: 10:00 AM – 9:00 PM<br>Sat–Sun: 8:00 AM – 9:00 PM</dd></dl>
+<div class="acts"><a class="btn btn-acc" href="https://xochipillitacobar.com/van-nuys-xochipilli-taco-bar-reservations">Reserve a table</a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Xochipilli+Taco+Bar+7213+Balboa+Blvd+Van+Nuys+CA+91406">Get directions</a></div></div>
+<div class="find"><b>7213 Balboa Blvd</b><span>Van Nuys, CA 91406</span><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Xochipilli+Taco+Bar+7213+Balboa+Blvd+Van+Nuys+CA+91406">Open in Google Maps</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p style="margin:0"><strong>Xochipilli Taco Bar</strong> · 7213 Balboa Blvd, Van Nuys, CA 91406 · <a href="tel:+18189222443">(818) 922-2443</a></p>
+<p class="credit">Sample design by MEDIA-T showing what a new site could look like. Not affiliated with or approved by Xochipilli Taco Bar. The menu, hours, phone and address come from the restaurant's own website and would be confirmed with the owner before anything goes live. The drawing is an illustration, not a photo.</p>
+</div></footer>
+<div class="callbar away" id="bar"><a class="btn btn-acc" href="tel:+18189222443">Call</a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Xochipilli+Taco+Bar+7213+Balboa+Blvd+Van+Nuys+CA+91406">Directions</a></div>
+<script>{
+const bar=document.getElementById('bar');const io=new IntersectionObserver(e=>bar.classList.toggle('away',e[0].isIntersecting));io.observe(document.getElementById('heroacts'));
+const b=document.getElementById('burger'),d=document.getElementById('drawer'),c=document.getElementById('close');
+const set=o=>{d.hidden=!o;b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';(o?c:b).focus()};
+b.onclick=()=>set(true);c.onclick=()=>set(false);d.querySelectorAll('a').forEach(a=>a.onclick=()=>set(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!d.hidden)set(false)});
+}</script>
+</body></html>
